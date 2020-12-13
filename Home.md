@@ -8,6 +8,11 @@ Own land and trade future work to control essential goods and services without d
 * Work Agreements represent legally binding commitments to achieve that future production.
 * Source Titles represent property ownership in land, tools, water-rights, mineral-rights.
 
+Product Tickets represent future goods and services.
+Work Agreements represent legally binding commitments to achieve future productions.
+Source Titles represent future goods and services and the property ownership of the land, tools, and sources used for production.  
+
+
 ## Terms of Operation
 * You may buy Product Tickets with money to receive that future good or service, just like crowdfunding.
 * You may buy Product Tickets by signing Work Agreements to achieve some future production in the system.
