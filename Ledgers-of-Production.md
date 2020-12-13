@@ -7,7 +7,7 @@ We use a set of shared ledgers to securely record Products, Land and Work.
 
 ## The Product Ledger
 This is a record of the quality and quantity of past and future Production.
-Groups auction future Products to crowdfund Land without debt.
+Future Products are crowdfunded to buy land without debt.
 Workers receive startup Products and future Products and future Land ownership.
 
 ## The Land Ledger
