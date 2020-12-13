@@ -6,29 +6,28 @@ We restructure the flow of value during startup and production by changing how w
 We use a set of shared ledgers to securely record Products, Land and Work.
 
 ## The Product Ledger
-This is a record of the quality and quantity of past and future Production.
-Future Products are crowdfunded to buy land without debt.
-Workers receive startup Products and future Products and future Land ownership.
+This records the quality and quantity of past and future production.
+Future products are crowdfunded to buy land without debt.
+Workers receive startup products and future products and future land ownership.
 
 ## The Land Ledger
-This is a record of the property titles of current and future Land ownership.
-Groups auction future Land ownership for future Labor signatures.
-Workers receive Land ownership as production goals are met.
+This records the property titles of current and future land ownership.
+Groups auction future Land ownership for future work contracts.
+Workers receive land ownership as each contract is complete.
 
 ## The Work Ledger
-This is a record of contract details and signatures of past and future Work.
-Workers auction future Work signatures for future Land ownership.
-Workers receive education, apprenticeship, teaming and standards.
+This records the contract details and signatures of past and future work.
 
-User Journey:
+## User Journey:
   Buy future goods and services to initiate and control that production.
   Pay with money, just like crowdfunding, or by signing one or more work contracts.
-  All of that money is used to buy land and tools without debt to begin production.
-  Workers do not receive money, but instead receive real land ownership.
-  During 'onramp', workers also receive a Basic Outcome of goods and services.
-  Land vests to workers as the first round-of-production is completed.
-  These land owners accept future goods and services as the natural ROI.
+. All of that money is used to buy land and tools without debt to begin production.
+  Workers receive good and services and own the land and sources required for that production.
+  Land and products vest to workers as the first round-of-production is completed.
+  
+
   Workers implicitly trade with other workers when they buy future goods and services.
+
   Permaculture and appropriate technology help ensure the essential infrastructure.
 
 Phase 0: Land Quest
