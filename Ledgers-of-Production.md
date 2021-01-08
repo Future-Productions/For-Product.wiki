@@ -1,5 +1,5 @@
 # Ledgers-of-Production
-Legally binding documents defining Future Products and Land Ownership and Labor Contracts.
+Legally binding documents defining Future Products, Land Ownership and Work Contracts.
 
 ## Product Ledger
 This records the quality and quantity of past, present and future production.
@@ -32,21 +32,14 @@ For each parcel,
   Vest land ownership to workers who make those goods and services.
 
 ### Phase 1: Tent City
-The first wave of workers may live in mobile homes, yurts or even tents while building more permanent shelter, probably as larger shared structures.
-Workers receive access to 'public' land, including roads planned as group decisions.
-Each worker receives access to a personal, unshared portion of land to build a private home.
+First workers will live in temporary structures while building the first shared structures.
+Workers receive immediate access to some shared land, including roads.
+Workers gain access to some unshared land as it becomes available(?)
+Workers gain ownership in that land as they complete work contracts.
 
 ### Phase 3: Tiny Town
 Production is localized through vertically-integrated supply chains based on permaculture.
 Abundance and permanent solutions emerge as economy and ecology align.
-No debt is created, and debt you already have can be worked off.
-Living without rent is obtainable...starting with the building team creating our dream
 
 ### Phase 4: Fun Factory
 Desktop manufacturing, 3D printing, cnc/robotics, etc.
-
-Team
-Permaculture: Geoff Lawton, John Liu, SantaCruzPermaculture.com
-Automation and Robotics: Marcin Jakubowski
-Appropriate Technology: Appropedia.org, OpenHardware.org
-Digital Ledgers: CreditCommons.net/credit-commons.pdf
