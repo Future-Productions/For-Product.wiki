@@ -1,36 +1,29 @@
 # Ledgers-of-Production
-A set of legally-binding ledgers to record the Land Ownership and Labor Contracts of Future Production.
+Legally binding documents defining Future Products and Land Ownership and Labor Contracts.
 
-We restructure the flow of value during startup and production by changing how we buy, own, and govern land to create a user driven, pull economy.
+## Product Ledger
+This records the quality and quantity of past, present and future production.
+Those future products are sold to buy land without debt.
 
-We use a set of shared ledgers to securely record Products, Land and Work.
-
-## The Product Ledger
-This records the quality and quantity of past and future production.
-Future products are crowdfunded to buy land without debt.
-Workers receive startup products and future products and future land ownership.
-
-## The Land Ledger
-This records the property titles of current and future land ownership.
+## Land Ledger
+This records the property titles of past, present and future land ownership.
 Groups auction future Land ownership for future work contracts.
-Workers receive land ownership as each contract is complete.
 
-## The Work Ledger
-This records the contract details and signatures of past and future work.
+## Work Ledger
+This records the contract details of past, present and future work.
+Workers receive land ownership as they complete contracts.
+Workers must also receive a Basic Outcome during bootup.
 
 ## User Journey:
-  Buy future goods and services to initiate and control that production.
-  Pay with money, just like crowdfunding, or by signing one or more work contracts.
-. All of that money is used to buy land and tools without debt to begin production.
-  Workers receive good and services and own the land and sources required for that production.
-  Land and products vest to workers as the first round-of-production is completed.
-  
+1. Buy future goods and services to initiate and control that production.
+1. Pay with money, just like crowdfunding, or by signing one or more work contracts.
+1. All of that money is used to buy land and tools without debt to begin production.
+1. Workers receive good and services and own the land and sources required for that production.
+1. Land and products vest to workers as the first round-of-production is completed.
+1. Workers implicitly trade with other workers when they buy future goods and services.
+1. Permaculture and appropriate technology help ensure essential infrastructure.
 
-  Workers implicitly trade with other workers when they buy future goods and services.
-
-  Permaculture and appropriate technology help ensure the essential infrastructure.
-
-Phase 0: Land Quest
+### Phase 0: Land Quest
 Find land for sale that can be used in this way.
 For each parcel,
   List all goods and services to be produced onsite.
@@ -38,18 +31,18 @@ For each parcel,
   Subgroups decide layout of shared spaces and primary road access.
   Vest land ownership to workers who make those goods and services.
 
-Phase 1: Tent City
+### Phase 1: Tent City
 The first wave of workers may live in mobile homes, yurts or even tents while building more permanent shelter, probably as larger shared structures.
 Workers receive access to 'public' land, including roads planned as group decisions.
 Each worker receives access to a personal, unshared portion of land to build a private home.
 
-Phase 3: Tiny Town
+### Phase 3: Tiny Town
 Production is localized through vertically-integrated supply chains based on permaculture.
 Abundance and permanent solutions emerge as economy and ecology align.
 No debt is created, and debt you already have can be worked off.
 Living without rent is obtainable...starting with the building team creating our dream
 
-Phase 4: Fun Factory
+### Phase 4: Fun Factory
 Desktop manufacturing, 3D printing, cnc/robotics, etc.
 
 Team
