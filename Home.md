@@ -1,7 +1,7 @@
 #                The For Product Business Model
 
 ## Statement of Intent
-Empower groups-of-groups to produce all essential goods and services.
+* Empower groups-of-groups to produce all essential goods and services.
 
 ## Definitions
 * Product Tickets represent future goods and services.
@@ -52,10 +52,10 @@ Empower groups-of-groups to produce all essential goods and services.
   * List pollution and any unavoidable externalities.
   * Change (your version of) any Product Ticket to vote on future production.
   * For each Product,
-    * Define SERVING-SIZE and a MIN-SCALE.
+    * Define SERVING-SIZE and MIN-SCALE.
     * Estimate production constraints like temperature, water, elevation.
-    * Estimate time delay before each round-of-production.
+    * Estimate time delay to complete each round-of-production (first will usually be longest).
     * Estimate pollution and other externalities.
     * For each SERVING-SIZE at MIN-SCALE,
-      * Estimate Land, Work and Tools to begin.
-      * Estimate projected quality and quantity.
+      * Estimate projected quality and quantity
+      * Estimate land, work tools and startup supplies to begin.
