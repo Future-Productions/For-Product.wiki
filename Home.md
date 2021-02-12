@@ -1,7 +1,7 @@
 #                The For Product Business Model
 
 ## Statement of Intent
-* Empower groups-of-groups to produce all essential goods and services.
+* Empower groups-of-groups to own and control the production of essential goods and services.
 
 ## Definitions
 * Product Tickets represent future goods and services.
