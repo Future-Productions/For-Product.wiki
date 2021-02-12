@@ -13,7 +13,7 @@ Empower groups-of-groups to produce all essential goods and services.
 * You may buy Product Tickets by signing Work Agreements to achieve some future production in the system.
 * When paying with Work Agreements, you also receive Source Title ownership as that production is completed.
 * As a Source Title owner, you may decide what must and must not be produced on that land.
-* As a Source Title owner, you must supply the work required for **that** production, or sign Work Agreements for other requests in the system.
+* As a Source Title owner, you must supply the work required for that production, or sign Work Agreements to fill other requests in the system.  You must have a chain-of-exchange to those other requests.
 * As a Source Title owner, you are the *automatic* owner of all future production on that land.
 * These terms must work when co-owing in groups and groups-of-groups, in a fractal way.
 
