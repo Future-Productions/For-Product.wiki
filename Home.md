@@ -59,3 +59,5 @@
     * For each SERVING-SIZE at MIN-SCALE,
       * Estimate projected quality and quantity
       * Estimate land, work tools and startup supplies to begin.
+
+Discuss this document at https://discord.gg/muGEQJCH
