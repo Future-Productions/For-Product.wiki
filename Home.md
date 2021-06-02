@@ -12,9 +12,9 @@
 * Find raw land for sale outside of city limits to build a self-hosted, permacultured ecovillage.
 * Verify all essential goods and services which can be produced at this location.
 * Issue and auction `Product Tickets` to secure the land and tools and startup supplies without debt.
-** Minimum price for each `Product Ticket` is set by total startup costs for that serving size.
+  * Minimum price for each `Product Ticket` is set by total startup costs for that serving size.
 * Issue and auction `Source Titles` to secure `Work Agreement` signatures.
-** If both auctions succeed, the property and tools can purchased and production may begin!
+  * If both auctions succeed, the property and tools can purchased and production may begin!
 
 ## Terms of Operation
 * Buy `Product Tickets` with money to receive that future good or service, just like crowdfunding.
