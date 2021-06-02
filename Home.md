@@ -1,20 +1,20 @@
 #                The For Product Business Model
 
 ## Statement of Intent
-* Enable groups, and groups-of-groups* to sell **future products**, buy **land without debt** and trade **future work** to produce all they need.
+* Enable groups, and groups-of-groups* to sell **future products**, buy **land without debt** and trade **future work** to produce all the goods and services they know they will need.
 
 ## Definitions
-* `Product Tickets` represent future goods and services.
-* `Work Agreements` represent legally binding commitments to achieve future production.
-* `Source Titles` represent fractal property ownership in land, tools, and other productive assets.
+* `Product Ticket`: Future good or service at a projected quantity and quality.
+* `Work Agreement`: Legally binding commitments to achieve future production.
+* `Source Title`: Fractal property ownership in land, tools, and other productive assets.
 
 ## Pilot Project Timeline
 * Find raw land for sale outside of city limits to build a self-hosted, permacultured ecovillage.
-* Verify all essential goods and services which can be produced at this location.
+* Verify all essential goods and services which can be produced at that location.
 * Issue and auction `Product Tickets` to secure the land and tools and startup supplies without debt.
   * Minimum price for each `Product Ticket` is set by total startup costs for that serving size.
 * Issue and auction `Source Titles` to secure `Work Agreement` signatures.
-  * If both auctions succeed, the property and tools can purchased and production may begin!
+  * If both auctions succeed, the DOA (or Trust) buys property and production begins!
 
 ## Terms of Operation
 * Buy `Product Tickets` with money to receive that future good or service, just like crowdfunding.
