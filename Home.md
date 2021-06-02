@@ -1,7 +1,7 @@
 #                The For Product Business Model
 
 ## Statement of Intent
-* Enable groups, and groups-of-groups* to sell **future products**, buy **land without debt** and trade **future work** to produce all the goods and services they know they will need.
+* Enable groups, and groups-of-groups to **sell future products**, **buy land without debt** and **trade future work** to produce all the goods and services they know they will need.
 
 ## Definitions
 * `Product Ticket`: Future good or service at a projected quantity and quality.
@@ -59,4 +59,6 @@
       * Estimate projected quality and quantity
       * Estimate land, work tools and startup supplies to begin.
 
-Discuss this document at https://discord.gg/muGEQJCH
+## Notes
+* Example `Work Agreement`: https://wiki.opensourceecology.org/wiki/OSE_Apprenticeship_Social_Contract
+* More discussion: https://discord.gg/muGEQJCH
