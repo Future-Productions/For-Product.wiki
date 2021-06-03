@@ -1,20 +1,20 @@
 #                The For Product Business Model
 
 ## Statement of Intent
-* Enable groups, and groups-of-groups to **sell future products**, **buy land without debt** and **trade future work** to produce all the goods and services they know they will need.
+* Insure future production by both enabling and restricting recursive grouping.
 
 ## Definitions
 * `Product Ticket`: Future good or service at a projected quantity and quality.
-* `Work Agreement`: Legally binding commitments to achieve future production.
-* `Source Title`: Fractal property ownership in land, tools, and other productive assets.
+* `Work Agreement`: Legally binding commitment to achieve future production.
+* `Source Title`: Fractal property ownership in land, tools, and other physical assets.
 
 ## Pilot Project Timeline
-* Find raw land for sale outside of city limits to build a self-hosted, permacultured ecovillage.
-* Verify all essential goods and services which can be produced at that location.
-* Issue and auction `Product Tickets` to secure the land and tools and startup supplies without debt.
-  * Minimum price for each `Product Ticket` is set by total startup costs for that serving size.
+* Find raw land for sale outside of city limits suitable for a permacultured ecovillage.
+* Verify all essential goods and services can be produced at that location or nearby.
+* DAO: Issue and auction `Product Tickets` to secure the land and tools without debt.
+  * Minimum price for each `Product Ticket` set by startup costs for that serving size.
 * Issue and auction `Source Titles` to secure `Work Agreement` signatures.
-  * If both auctions succeed, the DOA (or Trust) buys property and production begins!
+* If both auctions succeed, the DOA buys the property and holds ownership for now.
 
 ## Terms of Operation
 * Buy `Product Tickets` with money to receive that future good or service, just like crowdfunding.
@@ -26,7 +26,7 @@
 
 ## User Interface
 ### "'Buy `Product Ticket`'"
-  * Pay with future work or money to receive a time-delayed good or service.
+  * Pay with money or future work to receive a time-delayed good or service.
   * Workers implicitly trade with other workers in this way. (work-for-work)
 
 ### "'Bid-to-sign `Work Agreement`'" [This is how you pay with future work.]
@@ -60,5 +60,6 @@
       * Estimate land, work tools and startup supplies to begin.
 
 ## Notes
-* Example `Work Agreement`: https://wiki.opensourceecology.org/wiki/OSE_Apprenticeship_Social_Contract
-* More discussion: https://discord.gg/muGEQJCH
+* An example `Work Agreement`(?): https://wiki.opensourceecology.org/wiki/OSE_Apprenticeship_Social_Contract
+* More discussion: 
+https://signal.group/#CjQKIJKJQ6qW8pQ58eHijx-6KCEHrHq49M9qdOoR15Y1R3gyEhCS_GIsvbmPGr3gdOXttYKv
